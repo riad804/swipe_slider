@@ -2,6 +2,10 @@
 
 Swipe Slider is a customizable Flutter widget that enables users to interact with a slider using swipe gestures. It's perfect for implementing swipe-to-confirm actions, onboarding screens, or any scenario where a swipeable slider enhances user experience.
 
+## Screenshot
+
+![Swipe Slider Demo](screenshots/screenshot_1.png)
+
 ## Features
 
 - Customizable swipe slider widget for Flutter
